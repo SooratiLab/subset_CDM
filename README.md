@@ -1,13 +1,13 @@
-# Subset-Based Collective Decision-Making: Maintaining Decision Accuracy with Fewer Robots
-
-*Samratul Fuady, Danesh Tarapore, and Mohammad D. Soorati*
+# SubCDM: Collective Decision-Making with a Swarm Subset
 
 This repository contains the code accompanying our paper, which has been deployed on the ARGoS simulator.
+The paper has been accepted for presentation at the 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS).
+You can read the preprint here: [https://arxiv.org/abs/2508.00467](https://arxiv.org/abs/2508.00467)
 
 ## Running the Code  
 
 ### Prerequisites  
-Before running the simulations, you need to install [ARGoS](https://www.argos-sim.info/index.php).  
+Before running the simulations, you need to install [ARGoS](https://github.com/ilpincy/argos3).  
 
 ### Compilation  
 To compile the project, follow these steps:
@@ -42,5 +42,25 @@ To run a simulation, execute the appropriate configuration file:
   ```sh
   argos3 -c experiments/dist_subset.argos
   ```
+  
+## Cite Us
 
+If you use this work, please cite:
+
+> Samratul Fuady, Danesh Tarapore, and Mohammad D. Soorati.  
+> *SubCDM: Collective Decision-Making with a Swarm Subset*.  
+> arXiv preprint 	arXiv:2508.00467, 2025.  
+> [https://doi.org/10.48550/arXiv.2508.00467](https://doi.org/10.48550/arXiv.2508.00467)
+
+BibTeX:
+```bibtex
+@misc{fuady2025subcdm,
+      title={SubCDM: Collective Decision-Making with a Swarm Subset}, 
+      author={Samratul Fuady and Danesh Tarapore and Mohammad D. Soorati},
+      year={2025},
+      eprint={2508.00467},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://doi.org/10.48550/arXiv.2508.00467}, 
+}
   
